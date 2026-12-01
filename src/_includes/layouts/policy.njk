@@ -5,7 +5,11 @@ section: privacy
 {% set policyApp = apps | findApp(appSlug) %}
 {% set scopedPlatforms = policyApp.platforms | policyPlatforms(platformIds) %}
 <article class="document shell">
+  {% if section == 'privacy' %}
   <a class="back-link" href="/privacy/">← Privacy policies</a>
+  {% else %}
+  <a class="back-link" href="/#apps">← All apps</a>
+  {% endif %}
   <p class="eyebrow">{{ policyApp.name }} · {% for platform in scopedPlatforms %}{{ platform.name }}{% if not loop.last %} / {% endif %}{% endfor %}</p>
   <h1>{{ title }}</h1>
   <p class="document-meta">{% if updated %}Last updated {{ updated | readableDate }}{% else %}Effective date {{ effective | readableDate }}{% endif %}{% for platform in scopedPlatforms %}{% if platform.packageName %}<br><span class="package-name">{{ platform.name }} · {{ platform.packageName }}</span>{% endif %}{% endfor %}</p>
