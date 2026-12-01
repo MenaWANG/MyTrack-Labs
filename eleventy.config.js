@@ -29,7 +29,7 @@ export default function (config) {
       if (!validId(platform.id) || ids.has(platform.id) || !platform.name)
         throw new Error("Platform needs a unique id and name: " + app.slug);
       ids.add(platform.id);
-      if (!["Available", "In development", "Planned"].includes(platform.status))
+      if (!["Available", "Closed testing", "In development", "Planned"].includes(platform.status))
         throw new Error("Unknown platform status: " + platform.id);
       if (
         platform.status === "Available" &&

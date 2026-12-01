@@ -2,7 +2,9 @@
   {
     "slug": "myplatetrack",
     "name": "MyPlateTrack",
-    "summary": "Log your meals, get health insights, and plan your next grocery shop",
+    "tagline": "Eat Your Way to Health",
+    "summary": "Choose your health goals and discover Boost foods to support them. Build a grocery list that puts Boost foods first and keep a food journal to see how you are tracking.",
+    "searchDescription": "MyPlateTrack is an Android food journal guided by your health goals. Discover Boost foods that may support them, with food tips that link to their sources.",
     "supportEmail": "MyTrackLabs@gmail.com",
     "icon": "/assets/apps/myplatetrack/icon.png",
     "preview": "/assets/apps/myplatetrack/journal.png",
@@ -12,7 +14,7 @@
       {
         "id": "android",
         "name": "Android",
-        "status": "In development",
+        "status": "Closed testing",
         "packageName": "com.mytracklabs.myplatetrack",
         "storeLinks": [],
         "privacyPolicies": [
@@ -29,7 +31,7 @@
           },
           {
             "title": "Your Boost foods",
-            "text": "Choose foods you would like to eat more of, with source-linked food tips."
+            "text": "Choose your health goals to discover foods that may support them. Food tips explain why each food is suggested and link to the sources behind the suggestions."
           },
           {
             "title": "A bigger picture",
@@ -40,21 +42,44 @@
             "text": "Plan your groceries, then check off the list as you shop."
           }
         ],
+        "youtubeTrailerId": "pUDq0e8QnSw",
+        "webScreenshotPreviews": true,
         "screenshots": [
           {
-            "src": "/assets/apps/myplatetrack/journal.png",
-            "alt": "A saved lunch with foods recorded across food groups",
-            "caption": "Your food journal"
+            "src": "/assets/apps/myplatetrack/store-listing/01-choose-your-health-goals.png",
+            "alt": "Choose your health goals. Six goals are selected during setup."
           },
           {
-            "src": "/assets/apps/myplatetrack/research.png",
-            "alt": "Chickpeas selected with a source-linked food tip",
-            "caption": "Food and research"
+            "src": "/assets/apps/myplatetrack/store-listing/02-boost-foods-for-your-goals.png",
+            "alt": "Boost foods for your goals. Two food tips explain why lentils are on the list."
           },
           {
-            "src": "/assets/apps/myplatetrack/grocery.png",
-            "alt": "A saved grocery list grouped by aisle",
-            "caption": "Your next shop"
+            "src": "/assets/apps/myplatetrack/store-listing/03-tap-to-log-your-meals.png",
+            "alt": "Tap to log your meals. Kimchi, mushrooms, salmon, quinoa and oolong tea are selected for lunch."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/04-see-how-youre-tracking.png",
+            "alt": "See how you’re tracking. A ring chart shows Boost food frequency for six goals over 30 days."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/05-shop-for-your-goals.png",
+            "alt": "Shop for your goals. Avocado, blueberries and cherries are on the grocery list, with cherries checked off."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/06-recipes-you-can-trust.png",
+            "alt": "Recipes you can trust. Selecting salmon brings up a recipe from the Heart Foundation."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/07-boost-foods-day-by-day.png",
+            "alt": "Your Boost foods day by day. The calendar shows 12 Boost foods logged on 25 November."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/08-see-your-food-variety-grow.png",
+            "alt": "See your food variety grow. A chart compares the number of distinct foods eaten each month over a year."
+          },
+          {
+            "src": "/assets/apps/myplatetrack/store-listing/09-food-for-your-soul.png",
+            "alt": "Food for your soul. An optional Bible verse from 1 John appears alongside the meal tracker."
           }
         ],
         "artworkCredit": {
@@ -64,6 +89,24 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "changes": "Colour presentation adapted."
         },
+        "faq": [
+          {
+            "question": "What are Boost foods?",
+            "answer": "Choose the health goals that matter to you, such as heart health or gut health. For each goal, MyPlateTrack gives you a list of foods that may support it, with links to the research behind the suggestions. We call these Boost foods."
+          },
+          {
+            "question": "How can I use Boost foods?",
+            "answer": "Explore the food tips behind your Boost foods, then look for them when planning your grocery list or deciding what to eat. As you log meals, Insights shows how often you have included foods linked to each goal."
+          },
+          {
+            "question": "How is food variety counted?",
+            "answer": "Food Variety counts the different foods you log during a period. If you log salmon at lunch and dinner on the same day, it counts as one food for variety. Boost Frequency counts both meals for each health goal linked to salmon."
+          },
+          {
+            "question": "Where is my food journal stored?",
+            "answer": "Your journal stays on your Android device, and you can use MyPlateTrack without a MyTrack Labs account. You can export a backup or restore one from a file you choose."
+          }
+        ],
         "notice": "MyPlateTrack provides general food information, not medical advice. It does not diagnose, treat, cure or prevent medical conditions."
       }
     ]
@@ -80,6 +123,7 @@
         "id": "windows",
         "name": "Windows",
         "status": "Available",
+        "youtubeTrailerId": "wyxh-mG0Jxg",
         "storeLinks": [
           {
             "label": "Get it from Microsoft Store",

@@ -8,7 +8,7 @@ Apps for keeping track of what matters in everyday life, from the foods you eat 
 
 ## Our apps
 
-- **MyPlateTrack** - a food journal for exploring food variety, choosing your Boost foods and planning your next grocery shop. Android: in development.
+- **MyPlateTrack** - a food journal guided by your health goals. Discover Boost foods that may support your goals, put them first on your grocery list and track what you eat. Android is in closed testing.
 - **MyPathoTrack** - keep pathology results together, follow changes over time and remember planned tests. [Available for Windows](https://apps.microsoft.com/detail/9n6l9zjl2kzq); Android is planned.
 
 ## Privacy and support
