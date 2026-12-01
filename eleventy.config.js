@@ -1,4 +1,5 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { createHash } from "node:crypto";
 import { readFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 
@@ -70,6 +71,12 @@ export default function (config) {
   }
   config.addPlugin(HtmlBasePlugin);
   config.addPassthroughCopy("src/assets");
+  config.addGlobalData("stylesheetVersion", () =>
+    createHash("sha256")
+      .update(readFileSync(new URL("./src/assets/site.css", import.meta.url)))
+      .digest("hex")
+      .slice(0, 12),
+  );
   config.addFilter("findApp", (list, slug) => {
     const app = list.find((app) => app.slug === slug);
     if (!app) throw new Error("Unknown app policy slug: " + slug);
