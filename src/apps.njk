@@ -4,24 +4,74 @@ pagination:
   data: apps
   size: 1
   alias: app
+  addAllPagesToCollections: true
 permalink: "/apps/{{ app.slug }}/"
 eleventyComputed:
   title: "{{ app.name }}"
-  description: "{{ app.summary }}"
+  pageTitle: "{% if app.tagline %}{{ app.name }} — {{ app.tagline }}{% endif %}"
+  description: "{{ app.searchDescription or app.summary }}"
+  shareImage: "{{ app.icon }}"
 ---
 {% from 'macros/app-icon.njk' import appIcon %}
 <section class="app-hero shell">
   <a class="back-link" href="/#apps">← All apps</a>
-  <div class="app-hero-heading">{{ appIcon(app, 'large') }}<div><p class="eyebrow">{{ app.category or 'MYTRACK LABS' }}</p><h1>{{ app.name }}</h1></div></div>
+  <div class="app-hero-heading">{{ appIcon(app, 'large') }}<div><p class="eyebrow">{{ app.tagline or app.category or 'MYTRACK LABS' }}</p><h1>{{ app.name }}</h1></div></div>
   <p class="page-lead">{{ app.summary }}</p>
-  <div class="link-row"><a class="quiet-link" href="/apps/{{ app.slug }}/support/">App support</a>{% for platform in app.platforms %}<a class="quiet-link" href="#{{ platform.id }}">{{ platform.name }}</a>{% endfor %}</div>
+  <div class="link-row">
+    {% for platform in app.platforms %}
+    {% if platform.status == 'Closed testing' and platform.youtubeTrailerId %}
+    <a class="pill-link" href="#{{ platform.id }}-trailer">Watch the trailer</a>
+    {% endif %}
+    {% endfor %}
+    <a class="quiet-link" href="/apps/{{ app.slug }}/support/">App support</a>
+    {% for platform in app.platforms %}<a class="quiet-link" href="#{{ platform.id }}">{{ platform.name }}</a>{% endfor %}
+  </div>
 </section>
 {% for platform in app.platforms %}
 <section class="platform-section shell" id="{{ platform.id }}" aria-labelledby="{{ platform.id }}-heading">
   <div class="platform-heading"><h2 id="{{ platform.id }}-heading">{{ platform.name }}</h2><span class="availability{% if platform.status == 'Available' %} available{% endif %}">{{ platform.status }}</span></div>
   {% if platform.storeLinks.length or platform.privacyPolicies.length %}<div class="link-row platform-links">{% for link in platform.storeLinks %}<a class="pill-link" href="{{ link.url }}">{{ link.label }} <span aria-hidden="true">↗</span></a>{% endfor %}{% for policy in platform.privacyPolicies %}<a class="quiet-link" href="{{ policy.url }}">{{ policy.label }}</a>{% endfor %}</div>{% endif %}
+  {% if platform.youtubeTrailerId %}
+  <figure class="app-trailer" id="{{ platform.id }}-trailer">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ platform.youtubeTrailerId }}?rel=0" title="{{ app.name }} trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    <figcaption><a class="quiet-link" href="https://youtu.be/{{ platform.youtubeTrailerId }}">Watch the trailer on YouTube</a></figcaption>
+  </figure>
+  {% endif %}
   {% if platform.features %}<div class="feature-section"><div class="feature-grid">{% for feature in platform.features %}<div><h3>{{ feature.title }}</h3><p>{{ feature.text }}</p></div>{% endfor %}</div></div>{% endif %}
-  {% if platform.screenshots %}<div class="screens-section"><div class="screens-grid">{% for image in platform.screenshots %}<figure><div class="screen-holder"><img src="{{ image.src }}" alt="{{ image.alt }}" loading="lazy"></div><figcaption>{{ image.caption }}</figcaption></figure>{% endfor %}</div>{% if platform.artworkCredit %}<p class="art-credit">Artwork: <a href="{{ platform.artworkCredit.source }}">{{ platform.artworkCredit.creator }}</a>, <a href="{{ platform.artworkCredit.licenseUrl }}">{{ platform.artworkCredit.license }}</a>. {{ platform.artworkCredit.changes }}</p>{% endif %}</div>{% endif %}
+  {% if platform.screenshots %}
+  <div class="screens-section">
+    <h3>Screenshots</h3>
+    {% if platform.webScreenshotPreviews %}<p class="screens-hint">Swipe to see more. Tap an image to enlarge it.</p>{% endif %}
+    <div class="screens-grid{% if platform.webScreenshotPreviews %} screens-grid-swipe{% endif %}">
+      {% for image in platform.screenshots %}
+      {% if platform.webScreenshotPreviews %}
+      <a href="{{ image.src }}" aria-label="View full-size screenshot. {{ image.alt }}">
+        <picture>
+          <source type="image/webp" srcset="{{ image.src | replace('.png', '-720.webp') }}">
+          <img src="{{ image.src }}" alt="{{ image.alt }}" width="1080" height="1920" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      {% else %}
+      <img src="{{ image.src }}" alt="{{ image.alt }}" width="1080" height="1920" loading="lazy" decoding="async">
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% if platform.artworkCredit %}<p class="art-credit">Artwork: <a href="{{ platform.artworkCredit.source }}">{{ platform.artworkCredit.creator }}</a>, <a href="{{ platform.artworkCredit.licenseUrl }}">{{ platform.artworkCredit.license }}</a>. {{ platform.artworkCredit.changes }}</p>{% endif %}
+  </div>
+  {% endif %}
+  {% if platform.faq %}
+  <section class="app-faq" aria-labelledby="{{ platform.id }}-faq">
+    <h3 id="{{ platform.id }}-faq">Questions about {{ app.name }}</h3>
+    <dl>
+      {% for item in platform.faq %}
+      <div>
+        <dt>{{ item.question }}</dt>
+        <dd>{{ item.answer }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
   {% if platform.notice %}<div class="app-note"><p>{{ platform.notice }}</p></div>{% endif %}
 </section>
 {% endfor %}

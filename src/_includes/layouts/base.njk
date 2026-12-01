@@ -1,11 +1,24 @@
 <!doctype html>
+{% set documentTitle = pageTitle or (title + ' · ' + studio.name if title != studio.name else title) %}
+{% set documentDescription = description or studio.description %}
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ description or studio.description | escape }}">
+  <meta name="description" content="{{ documentDescription | escape }}">
   <meta name="theme-color" content="#f6f5ef">
-  <title>{{ title | escape }}{% if title != studio.name %} · {{ studio.name }}{% endif %}</title>
+  <title>{{ documentTitle | escape }}</title>
+  {% if noindex %}
+  <meta name="robots" content="noindex">
+  {% else %}
+  <link rel="canonical" href="{{ studio.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ studio.name }}">
+  <meta property="og:title" content="{{ documentTitle | escape }}">
+  <meta property="og:description" content="{{ documentDescription | escape }}">
+  <meta property="og:url" content="{{ studio.url }}{{ page.url }}">
+  {% if shareImage %}<meta property="og:image" content="{{ studio.url }}{{ shareImage }}">{% endif %}
+  {% endif %}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css">
 </head>

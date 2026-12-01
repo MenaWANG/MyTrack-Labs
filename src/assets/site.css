@@ -396,43 +396,67 @@ h1 em {
   color: var(--muted);
   margin: 0;
 }
+.app-trailer {
+  margin: 32px 0;
+}
+.app-trailer iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 14px;
+  background: var(--ink);
+}
+.app-trailer figcaption {
+  margin-top: 8px;
+}
 .screens-section {
   padding-bottom: 42px;
+}
+.screens-section h3,
+.app-faq h3 {
+  margin: 0 0 14px;
+  font-size: 22px;
+}
+.screens-hint {
+  display: none;
 }
 .screens-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
-.screens-grid figure {
-  margin: 0;
+.screens-grid a {
+  display: block;
   min-width: 0;
-}
-.screen-holder {
-  background: var(--sage);
-  padding: 24px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  height: 600px;
-  overflow: hidden;
-}
-.screen-holder img {
-  max-width: 100%;
-  width: 238px;
   border-radius: 14px;
-  border: 5px solid #f8faf3;
 }
-.screens-grid figcaption {
-  font-size: 14px;
-  margin-top: 12px;
+.screens-grid img {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
 }
 .art-credit {
   color: var(--muted);
   font-size: 12px;
   margin-top: 30px;
+}
+.app-faq {
+  padding-block: 26px;
+  border-top: 1px solid var(--line);
+}
+.app-faq dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+  margin: 0;
+}
+.app-faq dt {
+  font-weight: 700;
+}
+.app-faq dd {
+  color: var(--muted);
+  margin: 4px 0 0;
 }
 .app-note {
   font-size: 14px;
@@ -583,11 +607,8 @@ h1 em {
     flex-direction: column;
   }
   .screens-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
-  }
-  .screen-holder {
-    padding: 12px;
-    height: 580px;
   }
   .app-card-copy {
     padding: 28px 24px;
@@ -746,17 +767,28 @@ h1 em {
   }
   .screens-grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 16px;
   }
-  .screen-holder {
-    height: 580px;
-    padding: 20px;
-  }
-  .screen-holder img {
-    width: 228px;
-  }
-  .screens-grid figcaption {
+  .screens-hint {
+    display: block;
+    color: var(--muted);
     font-size: 14px;
+    margin: 0 0 12px;
+  }
+  .screens-grid-swipe {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(82%, 360px);
+    overflow-x: auto;
+    padding: 10px;
+    scroll-padding-inline: 10px;
+    scroll-snap-type: x proximity;
+  }
+  .screens-grid-swipe a {
+    scroll-snap-align: start;
+  }
+  .app-faq dl {
+    grid-template-columns: 1fr;
   }
   .app-note {
     padding-bottom: 36px;
