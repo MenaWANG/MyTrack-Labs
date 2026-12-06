@@ -22,7 +22,7 @@ The current Android app contains no advertising or remote crash-reporting SDK. I
 
 Google Play handles payments. RevenueCat processes an anonymous app user ID, purchase and subscription records, paywall interactions and technical information to verify Pro access and provide purchase support. Your food journal, grocery list, health goals, favorites and backups stay separate from these services. See the [RevenueCat privacy policy](https://www.revenuecat.com/privacy) and the [Google privacy policy](https://policies.google.com/privacy).
 
-During the closed test, you can copy your Support ID and share it privately with MyTrack Labs to receive Pro access. Use **Me → MyPlateTrack Pro** to refresh access, restore eligible purchases or manage your subscription. Resetting your journal or restoring a journal backup leaves store billing and purchase records unchanged.
+During the closed test, you can copy your Support ID and share it privately with MyTrack Labs to receive Pro access. Use **Me → MyPlateTrack Pro** to view your membership status, restore eligible purchases or manage your subscription. Resetting your journal or restoring a journal backup leaves store billing and purchase records unchanged.
 
 ## Daily reminders
 
