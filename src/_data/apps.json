@@ -14,9 +14,14 @@
       {
         "id": "android",
         "name": "Android",
-        "status": "Closed testing",
+        "status": "Available",
         "packageName": "com.mytracklabs.myplatetrack",
-        "storeLinks": [],
+        "storeLinks": [
+          {
+            "label": "Get it on Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.mytracklabs.myplatetrack"
+          }
+        ],
         "privacyPolicies": [
           {
             "label": "Android privacy policy",
@@ -42,7 +47,7 @@
             "text": "Plan your groceries, then check off the list as you shop."
           }
         ],
-        "youtubeTrailerId": "pUDq0e8QnSw",
+        "youtubeTrailerId": "J_6jItyuL6o",
         "webScreenshotPreviews": true,
         "screenshots": [
           {
