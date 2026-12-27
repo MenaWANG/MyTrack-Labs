@@ -8,14 +8,14 @@ Apps for keeping track of what matters in everyday life, from the foods you eat 
 
 ## Our apps
 
-- **MyPlateTrack** - a food journal guided by your health goals. Discover Boost foods that may support your goals, put them first on your grocery list and track what you eat. Available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.mytracklabs.myplatetrack).
+- **MyPlateTrack** - recipes, meal planning and groceries guided by your health goals. Find dishes that support your goals, plan your week, shop from one list and log what you eat. Available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.mytracklabs.myplatetrack); an iPhone version is in development.
 - **MyPathoTrack** - keep pathology results together, follow changes over time and remember planned tests. [Available for Windows](https://apps.microsoft.com/detail/9n6l9zjl2kzq); Android is planned.
 
 ## Privacy and support
 
 Privacy information is specific to each app and platform.
 
-- [MyPlateTrack - Android privacy policy](https://menawang.github.io/MyTrack-Labs/apps/myplatetrack/privacy/)
+- [MyPlateTrack - Privacy policy](https://menawang.github.io/MyTrack-Labs/apps/myplatetrack/privacy/)
 - [MyPathoTrack - Windows privacy policy](https://menawang.github.io/MyTrack-Labs/apps/mypathotrack/privacy/windows/)
 - [Website privacy](https://menawang.github.io/MyTrack-Labs/privacy/)
 - [App support](https://menawang.github.io/MyTrack-Labs/support/)

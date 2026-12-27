@@ -3,13 +3,13 @@
     "slug": "myplatetrack",
     "name": "MyPlateTrack",
     "tagline": "Eat Your Way to Health",
-    "summary": "Choose your health goals and discover Boost foods to support them. Build a grocery list that puts Boost foods first and keep a food journal to see how you are tracking.",
-    "searchDescription": "MyPlateTrack is an Android food journal guided by your health goals. Discover Boost foods that may support them, with food tips that link to their sources.",
+    "summary": "Pick the health goals that matter to you and find dishes that support them. Plan your week, shop from one list and log your meals in seconds.",
+    "searchDescription": "MyPlateTrack is an Android app for recipes, meal planning and grocery shopping, guided by your health goals. Food tips link to their sources.",
     "supportEmail": "MyTrackLabs@gmail.com",
     "icon": "/assets/apps/myplatetrack/icon.png",
     "preview": "/assets/apps/myplatetrack/journal.png",
     "previewAlt": "A saved MyPlateTrack lunch with foods grouped by category",
-    "category": "Food journal",
+    "category": "Meals and grocery",
     "platforms": [
       {
         "id": "android",
@@ -24,67 +24,70 @@
         ],
         "privacyPolicies": [
           {
-            "label": "Android privacy policy",
+            "label": "Privacy policy",
             "url": "/apps/myplatetrack/privacy/",
             "file": "myplatetrack.md"
           }
         ],
         "features": [
           {
-            "title": "Your everyday plate",
-            "text": "Keep a simple record of the foods you eat, by meal."
+            "title": "Recipes for your goals",
+            "text": "Browse 150+ hand-picked recipes, including Asian dishes, and see which health goals each one supports."
           },
           {
-            "title": "Your Boost foods",
-            "text": "Choose your health goals to discover foods that may support them. Food tips explain why each food is suggested and link to the sources behind the suggestions."
+            "title": "Food tips with sources",
+            "text": "Tap a Boost food to learn how it may support your goals, with a link to the research."
           },
           {
-            "title": "A bigger picture",
-            "text": "Explore your food variety and Boost frequency over time."
+            "title": "Your week, planned",
+            "text": "Fill your week with dishes for your goals, then move meals around to suit you."
           },
           {
-            "title": "Your next shop",
-            "text": "Plan your groceries, then check off the list as you shop."
+            "title": "One grocery list",
+            "text": "Send recipes to one list, with amounts added up and sorted by aisle."
+          },
+          {
+            "title": "Meals logged in seconds",
+            "text": "Log a whole recipe, or one food at a time."
+          },
+          {
+            "title": "Little wins, celebrated",
+            "text": "Watch your Boost frequency and food variety grow, and celebrate milestones along the way."
           }
         ],
-        "youtubeTrailerId": "J_6jItyuL6o",
         "webScreenshotPreviews": true,
         "screenshots": [
           {
-            "src": "/assets/apps/myplatetrack/store-listing/01-choose-your-health-goals.png",
-            "alt": "Choose your health goals. Six goals are selected during setup."
+            "src": "/assets/apps/myplatetrack/store-listing/01-goals.png",
+            "alt": "Choose what matters to you. Four health goals are selected during setup."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/02-boost-foods-for-your-goals.png",
-            "alt": "Boost foods for your goals. Two food tips explain why lentils are on the list."
+            "src": "/assets/apps/myplatetrack/store-listing/02-recipes.png",
+            "alt": "Recipes for your health goals. Chickpea and kale pasta and citrus quinoa avocado salad are among the dishes suggested."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/03-tap-to-log-your-meals.png",
-            "alt": "Tap to log your meals. Kimchi, mushrooms, salmon, quinoa and oolong tea are selected for lunch."
+            "src": "/assets/apps/myplatetrack/store-listing/03-food-tips.png",
+            "alt": "See what each food can do. A tip for lentils in a warm chicken and lentil salad links to its source."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/04-see-how-youre-tracking.png",
-            "alt": "See how you’re tracking. A ring chart shows Boost food frequency for six goals over 30 days."
+            "src": "/assets/apps/myplatetrack/store-listing/04-week.png",
+            "alt": "Plan your week in a few taps, with Pro. Breakfasts and dinners are planned for the week of 4 January."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/05-shop-for-your-goals.png",
-            "alt": "Shop for your goals. Avocado, blueberries and cherries are on the grocery list, with cherries checked off."
+            "src": "/assets/apps/myplatetrack/store-listing/05-grocery.png",
+            "alt": "One list, all added up. Ingredients from three recipes are combined and sorted by aisle."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/06-recipes-you-can-trust.png",
-            "alt": "Recipes you can trust. Selecting salmon brings up a recipe from the Heart Foundation."
+            "src": "/assets/apps/myplatetrack/store-listing/06-log.png",
+            "alt": "Log a meal in a few taps. A warm chicken and lentil salad is logged for lunch."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/07-boost-foods-day-by-day.png",
-            "alt": "Your Boost foods day by day. The calendar shows 12 Boost foods logged on 25 November."
+            "src": "/assets/apps/myplatetrack/store-listing/07-insights.png",
+            "alt": "See your plates add up. A ring chart shows Boost frequency for six goals over the last 30 days."
           },
           {
-            "src": "/assets/apps/myplatetrack/store-listing/08-see-your-food-variety-grow.png",
-            "alt": "See your food variety grow. A chart compares the number of distinct foods eaten each month over a year."
-          },
-          {
-            "src": "/assets/apps/myplatetrack/store-listing/09-food-for-your-soul.png",
-            "alt": "Food for your soul. An optional Bible verse from 1 John appears alongside the meal tracker."
+            "src": "/assets/apps/myplatetrack/store-listing/08-celebrate.png",
+            "alt": "Little wins, celebrated. A first warm chicken and lentil salad is celebrated with the goals it supports."
           }
         ],
         "artworkCredit": {
@@ -101,18 +104,38 @@
           },
           {
             "question": "How can I use Boost foods?",
-            "answer": "Explore the food tips behind your Boost foods, then look for them when planning your grocery list or deciding what to eat. As you log meals, Insights shows how often you have included foods linked to each goal."
+            "answer": "Tap the Boost foods on a recipe to read the tips behind them, then add the dishes you like to your week or your grocery list. As you log meals, Insights shows how often you have included foods linked to each goal."
           },
           {
             "question": "How is food variety counted?",
             "answer": "Food Variety counts the different foods you log during a period. If you log salmon at lunch and dinner on the same day, it counts as one food for variety. Boost Frequency counts both meals for each health goal linked to salmon."
           },
           {
+            "question": "Is MyPlateTrack free?",
+            "answer": "Everything is free for your first 30 days, with no subscription needed. After that, recipes, food tips, logging, Insights and your grocery list stay free, with up to 3 recipes on the list at a time. Pro is a yearly subscription that adds weekly planning, saved plans, unlimited recipes on your list, and conversion between metric and imperial units."
+          },
+          {
             "question": "Where is my food journal stored?",
-            "answer": "Your journal stays on your Android device, and you can use MyPlateTrack without a MyTrack Labs account. You can export a backup or restore one from a file you choose."
+            "answer": "Your journal stays on your phone, and you can use MyPlateTrack without a MyTrack Labs account. You can export a backup or restore one from a file you choose."
+          },
+          {
+            "question": "Which languages can I use?",
+            "answer": "English and Simplified Chinese."
           }
         ],
         "notice": "MyPlateTrack provides general food information, not medical advice. It does not diagnose, treat, cure or prevent medical conditions."
+      },
+      {
+        "id": "ios",
+        "name": "iPhone",
+        "status": "In development",
+        "privacyPolicies": [
+          {
+            "label": "Privacy policy",
+            "url": "/apps/myplatetrack/privacy/",
+            "file": "myplatetrack.md"
+          }
+        ]
       }
     ]
   },
