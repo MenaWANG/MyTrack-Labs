@@ -381,10 +381,13 @@ h1 em {
 }
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--feature-columns, 4), minmax(0, 1fr));
   gap: 30px;
   border-top: 1px solid var(--line);
   padding-top: 32px;
+}
+.feature-grid:has(> :nth-child(6):last-child) {
+  --feature-columns: 3;
 }
 .feature-grid h3 {
   font-size: 18px;
@@ -423,7 +426,7 @@ h1 em {
 }
 .screens-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
 }
 .screens-grid a {
