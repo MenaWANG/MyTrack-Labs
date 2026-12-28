@@ -4,7 +4,7 @@ title: MyPlateTrack Privacy Policy
 description: How MyPlateTrack handles your local journal, backups and Pro subscription data on Android and iPhone.
 appSlug: myplatetrack
 platformIds: [android, ios]
-updated: "2026-12-27"
+updated: "2026-12-28"
 permalink: /apps/myplatetrack/privacy/
 ---
 
@@ -16,11 +16,11 @@ MyPlateTrack works without an account. The app stores your food journal in a loc
 
 The app stores the foods you record, their meal slots and calendar dates, modification timestamps, your chosen health goals, favorite recipe IDs, your planned meals and saved plans, the milestones you reach, your current grocery list with your own items, notes and checked states, and display preferences. Health goals are the interests you choose for food suggestions. Boost foods are calculated from those goals and the app's current food tips. For journals from earlier versions, previous Boost choices are retained until you confirm your goals. Grocery check-off does not create a purchase history or food-journal entry.
 
-The app contains no advertising or remote crash-reporting SDK. It does not collect advertising identifiers, location, contacts, photos, microphone recordings or camera data, and does not connect to Apple Health, Health Connect or medical devices. Core assets and food-tip content are bundled for offline use. The app uses the Internet for purchase services.
+The app contains no advertising or remote crash-reporting SDK. It does not use your phone's location or collect advertising identifiers, contacts, photos, microphone recordings or camera data, and does not connect to Apple Health, Health Connect or medical devices. Core assets and food-tip content are bundled for offline use. The app uses the Internet for purchase services.
 
 ## Purchases and subscriptions
 
-Google Play handles payments on Android, and the App Store handles them on iPhone. RevenueCat processes an anonymous app user ID, purchase and subscription records, paywall interactions and technical information to verify Pro access and provide purchase support. Your food journal, grocery list, health goals, favorites and backups stay separate from these services. See the [RevenueCat privacy policy](https://www.revenuecat.com/privacy), the [Google privacy policy](https://policies.google.com/privacy) and the [Apple privacy policy](https://www.apple.com/legal/privacy/).
+Google Play handles payments on Android, and the App Store handles them on iPhone. RevenueCat processes an anonymous app user ID, purchase and subscription records, paywall interactions and technical information to verify Pro access and provide purchase support. It may use your IP address to work out your country. Your food journal, grocery list, health goals, favorites and backups stay separate from these services. See the [RevenueCat privacy policy](https://www.revenuecat.com/privacy), the [Google privacy policy](https://policies.google.com/privacy) and the [Apple privacy policy](https://www.apple.com/legal/privacy/).
 
 If you need help with a purchase, you can copy your Support ID in the app and choose to share it with MyTrack Labs. Use **Me → MyPlateTrack Pro** to view your membership status, restore eligible purchases or manage your subscription. Resetting your journal or restoring a journal backup leaves store billing and purchase records unchanged.
 
