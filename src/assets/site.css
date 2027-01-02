@@ -966,3 +966,61 @@ h1 em {
     font-size: 29px;
   }
 }
+
+.maker-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px 72px;
+  margin-top: 80px;
+  padding-top: 56px;
+  border-top: 1px solid var(--line);
+}
+.maker-section h2 {
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.maker-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.75;
+  max-width: 42ch;
+}
+.maker-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.maker-points li + li {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 20px;
+}
+.maker-points h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+.maker-points p {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .maker-section {
+    grid-template-columns: 1fr;
+    margin-top: 52px;
+    padding-top: 44px;
+  }
+}
+@media (max-width: 600px) {
+  .maker-section h2 {
+    font-size: 32px;
+  }
+  .site-header nav {
+    gap: 18px;
+  }
+}

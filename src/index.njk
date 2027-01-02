@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
 title: MyTrack Labs
-description: Helping you remember what matters to you. Explore MyTrack Labs apps for food journals, pathology results and more.
+description: Helping you track what matters to you. Explore MyTrack Labs apps for food journals, pathology results and more.
 ---
 {% from 'macros/app-icon.njk' import appIcon %}
 <section class="hero shell">
   <p class="eyebrow">MYTRACK LABS</p>
-  <h1>Helping you remember<br><em>what matters to you.</em></h1>
+  <h1>Helping you track<br><em>what matters to you.</em></h1>
   <div class="hero-bottom"><p>From everyday meals to pathology results, <br>keep the things you want to remember together.</p><a class="text-link" href="#apps">Explore our apps <span aria-hidden="true">↘</span></a></div>
 </section>
 <section class="apps-section shell" id="apps" aria-labelledby="apps-heading">
@@ -19,5 +19,13 @@ description: Helping you remember what matters to you. Explore MyTrack Labs apps
     </article>
   {% endfor %}
   </div>
+</section>
+<section class="maker-section shell" aria-labelledby="maker-heading">
+  <div class="maker-copy"><p class="eyebrow">WHO MAKES THESE APPS</p><h2 id="maker-heading">Hi, I’m Mena.</h2><p>I’m a data scientist with a PhD and more than ten years in data and AI. I make apps that are simple to use and careful with your information.</p><a class="quiet-link" href="/about/">More about MyTrack Labs</a></div>
+  <ul class="maker-points">
+    <li><h3>Sources you can check</h3><p>Food tips in MyPlateTrack link to the research behind them.</p></li>
+    <li><h3>Your records stay with you</h3><p>What you log is kept on your own device. No MyTrack Labs account needed.</p></li>
+    <li><h3>Open-source work</h3><p>I also created <a href="https://github.com/MenaWANG/mlarena">MLArena</a>, a machine learning toolkit with more than 44,000 downloads.</p></li>
+  </ul>
 </section>
 <section class="contact-section shell"><div><p class="eyebrow">HELLO, FROM MYTRACK LABS</p><h2>A question or an idea?</h2></div><a class="text-link" href="mailto:{{ studio.email }}">{{ studio.email }} <span aria-hidden="true">↗</span></a></section>
