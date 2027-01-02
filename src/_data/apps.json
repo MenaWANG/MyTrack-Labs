@@ -16,6 +16,7 @@
         "name": "Android",
         "status": "Available",
         "packageName": "com.mytracklabs.myplatetrack",
+        "freeToInstall": "Free to install, with every feature free for the first 30 days. Pro is an optional yearly subscription.",
         "storeLinks": [
           {
             "label": "Get it on Google Play",

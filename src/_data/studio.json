@@ -3,5 +3,17 @@
   "url": "https://menawang.github.io/MyTrack-Labs",
   "email": "MyTrackLabs@gmail.com",
   "description": "Helping you track what matters to you. Discover MyTrack Labs apps, platform availability, support and privacy policies.",
-  "mission": "Helping you track what matters to you."
+  "mission": "Helping you track what matters to you.",
+  "maker": {
+    "name": "Mena Wang",
+    "honorificSuffix": "PhD",
+    "jobTitle": "Data scientist",
+    "knowsAbout": ["Data science", "Machine learning", "Health communication", "Science communication"],
+    "sameAs": [
+      "https://menawang.github.io/online-cv/",
+      "https://github.com/MenaWANG",
+      "https://www.linkedin.com/in/mena-ning-wang",
+      "https://menawang.medium.com/"
+    ]
+  }
 }

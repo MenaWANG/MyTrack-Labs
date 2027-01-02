@@ -1,0 +1,49 @@
+{#- Describes MyTrack Labs, its maker and its apps to search engines and AI agents. Visitors do not see it. -#}
+{%- set isHome = page.url == '/' -%}
+{%- set appPage = '/apps/' + app.slug + '/' if app else '' -%}
+{%- if isHome or page.url == '/about/' or (app and page.url == appPage) -%}
+{%- set orgId = studio.url + '/#organization' -%}
+{%- set makerId = studio.url + '/about/#maker' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ orgId | dump | safe }},
+      "name": {{ studio.name | dump | safe }},
+      "url": {{ (studio.url + '/') | dump | safe }},
+      "slogan": {{ studio.mission | dump | safe }},
+      "email": {{ studio.email | dump | safe }},
+      "founder": { "@id": {{ makerId | dump | safe }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ makerId | dump | safe }},
+      "name": {{ studio.maker.name | dump | safe }},
+      "honorificSuffix": {{ studio.maker.honorificSuffix | dump | safe }},
+      "jobTitle": {{ studio.maker.jobTitle | dump | safe }},
+      "url": {{ (studio.url + '/about/') | dump | safe }},
+      "knowsAbout": {{ studio.maker.knowsAbout | dump | safe }},
+      "sameAs": {{ studio.maker.sameAs | dump | safe }}
+    }
+    {%- for item in apps %}{% if isHome or (app and item.slug == app.slug) %}{% for platform in item.platforms %}{% if platform.status == 'Available' %},
+    {
+      "@type": "SoftwareApplication",
+      "@id": {{ (studio.url + '/apps/' + item.slug + '/#' + platform.id) | dump | safe }},
+      "name": {{ item.name | dump | safe }},
+      "description": {{ item.summary | dump | safe }},
+      "url": {{ (studio.url + '/apps/' + item.slug + '/') | dump | safe }},
+      "image": {{ (studio.url + item.icon) | dump | safe }},
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": {{ platform.name | dump | safe }},
+      "installUrl": {{ platform.storeLinks[0].url | dump | safe }},
+      {% if platform.freeToInstall %}"offers": { "@type": "Offer", "price": 0, "priceCurrency": "AUD", "description": {{ platform.freeToInstall | dump | safe }} },
+      {% endif %}"featureList": [{% for feature in platform.features %}{{ (feature.title + ': ' + feature.text) | dump | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
+      "author": { "@id": {{ makerId | dump | safe }} },
+      "publisher": { "@id": {{ orgId | dump | safe }} }
+    }{% endif %}{% endfor %}{% endif %}{% endfor %}
+  ]
+}
+</script>
+{%- endif %}
