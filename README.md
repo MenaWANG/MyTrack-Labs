@@ -1,6 +1,6 @@
 # MyTrack Labs
 
-**Helping you remember what matters to you.**
+**Helping you track what matters to you.**
 
 Apps for keeping track of what matters in everyday life, from the foods you eat to your pathology results.
 
@@ -9,7 +9,7 @@ Apps for keeping track of what matters in everyday life, from the foods you eat 
 ## Our apps
 
 - **MyPlateTrack** - recipes, meal planning and groceries guided by your health goals. Find dishes that support your goals, plan your week, shop from one list and log what you eat. Available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.mytracklabs.myplatetrack); an iPhone version is in development.
-- **MyPathoTrack** - keep pathology results together, follow changes over time and remember planned tests. [Available for Windows](https://apps.microsoft.com/detail/9n6l9zjl2kzq); Android is planned.
+- **MyPathoTrack** - keep your whole household’s pathology results in one place, follow changes over time and remember planned tests. [Available for Windows](https://apps.microsoft.com/detail/9n6l9zjl2kzq); Android and iPhone are planned.
 
 ## Privacy and support
 

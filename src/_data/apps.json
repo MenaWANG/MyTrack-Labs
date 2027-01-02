@@ -3,7 +3,7 @@
     "slug": "myplatetrack",
     "name": "MyPlateTrack",
     "tagline": "Eat Your Way to Health",
-    "summary": "Pick the health goals that matter to you and find dishes that support them. Plan your week, shop from one list and log your meals in seconds.",
+    "summary": "A simple, friendly meal planner that helps you eat your way to health. Choose your health goals, use up what’s in your kitchen, and get a week of meals you’ll love with one grocery list.",
     "searchDescription": "MyPlateTrack is an Android app for recipes, meal planning and grocery shopping, guided by your health goals. Food tips link to their sources.",
     "supportEmail": "MyTrackLabs@gmail.com",
     "icon": "/assets/apps/myplatetrack/icon.png",
@@ -143,7 +143,7 @@
     "slug": "mypathotrack",
     "name": "MyPathoTrack",
     "category": "Pathology results",
-    "summary": "Keep pathology results together, follow changes over time and remember planned tests.",
+    "summary": "Keep your whole household’s pathology results in one place, follow changes over time and remember planned tests.",
     "initials": "MP",
     "supportEmail": "MyTrackLabs@gmail.com",
     "platforms": [
@@ -188,6 +188,13 @@
       {
         "id": "android",
         "name": "Android",
+        "status": "Planned",
+        "storeLinks": [],
+        "privacyPolicies": []
+      },
+      {
+        "id": "ios",
+        "name": "iPhone",
         "status": "Planned",
         "storeLinks": [],
         "privacyPolicies": []

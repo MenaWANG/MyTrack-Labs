@@ -27,7 +27,7 @@
   <header class="site-header shell">
     <a class="wordmark" href="/" aria-label="MyTrack Labs home">MyTrack <span>Labs</span><i aria-hidden="true"></i></a>
     <nav aria-label="Main navigation">
-      <a href="/#apps">Apps</a><a href="/privacy/"{% if section == 'privacy' %} aria-current="location"{% endif %}>Privacy</a><a href="/support/"{% if section == 'support' %} aria-current="location"{% endif %}>Support</a>
+      <a href="/#apps">Apps</a><a href="/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a><a href="/privacy/"{% if section == 'privacy' %} aria-current="location"{% endif %}>Privacy</a><a href="/support/"{% if section == 'support' %} aria-current="location"{% endif %}>Support</a>
     </nav>
   </header>
   <main id="main">{{ content | safe }}</main>
