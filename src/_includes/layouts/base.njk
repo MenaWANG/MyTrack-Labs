@@ -19,6 +19,7 @@
   <meta property="og:url" content="{{ studio.url }}{{ page.url }}">
   {% if shareImage %}<meta property="og:image" content="{{ studio.url }}{{ shareImage }}">{% endif %}
   {% endif %}
+  {% include "structured-data.njk" %}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v={{ stylesheetVersion }}">
 </head>
